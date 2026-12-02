@@ -1,0 +1,42 @@
+[
+  {
+    "question": "辐照度与累计辐照量的单位分别是什么？",
+    "expected_source": "irradiance.md"
+  },
+  {
+    "question": "GHI 和阵列面辐照度 POA 有什么区别？",
+    "expected_source": "irradiance.md"
+  },
+  {
+    "question": "辐照度相同时，温度升高会怎样影响光伏组件的输出功率？",
+    "expected_source": "temperature.md"
+  },
+  {
+    "question": "晴空指数应该怎样计算？",
+    "expected_source": "clear-sky.md"
+  },
+  {
+    "question": "日出和日落时，晴空模型分母太小会带来什么问题？",
+    "expected_source": "clear-sky.md"
+  },
+  {
+    "question": "MAE 和 RMSE 哪个对大误差更敏感？",
+    "expected_source": "evaluation.md"
+  },
+  {
+    "question": "日前预测中使用目标日实测气象数据，为什么会造成数据泄露？",
+    "expected_source": "leakage.md"
+  },
+  {
+    "question": "时间切分后，标准化的均值和标准差应该在哪个数据集计算？",
+    "expected_source": "leakage.md"
+  },
+  {
+    "question": "巴斯克芝士蛋糕配方是什么？",
+    "expected_source": null
+  },
+  {
+    "question": "猫咪剪指甲有哪些步骤？",
+    "expected_source": null
+  }
+]
